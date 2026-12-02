@@ -8,3 +8,8 @@ dependencies = [
     "requests>=2.34.2",
     "streamlit>=1.68.0",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
