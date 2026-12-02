@@ -22,10 +22,7 @@ st.markdown(
 )
 
 # API endpoint
-API_URL = st.text_input(
-    "API URL",
-    value="http://localhost:8001/predict"
-)
+API_URL = st.secrets['API_URL']
 
 # Input form
 with st.form("penguin_form"):
